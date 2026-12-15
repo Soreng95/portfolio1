@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Compiled TypeScript output — built by GitHub Actions on deploy, never committed
+js/
+
+# Deploy folder assembled by the workflow
+_site/
+
+# OS files
+.DS_Store
