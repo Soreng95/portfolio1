@@ -1,0 +1,14 @@
+{
+  "name": "portfolio1",
+  "version": "1.0.0",
+  "description": "Single page portfolio website built with HTML, CSS and TypeScript",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
