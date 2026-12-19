@@ -3,11 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emil Søreng — Developer and Entrepreneur</title>
     <meta
       name="description"
-      content="Front-end developer portfolio showcasing projects built with HTML, CSS, JavaScript and TypeScript."
+      content="Portfolio of Emil Søreng, developer and CEO at TicketToken. Projects built with HTML, CSS, JavaScript and TypeScript."
     />
-    <title>Portfolio — Front-end Developer</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Emil Søreng — Developer and Entrepreneur" />
+    <meta
+      property="og:description"
+      content="Portfolio of Emil Søreng, developer and CEO at TicketToken."
+    />
+    <meta property="og:url" content="https://soreng95.github.io/portfolio1/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,13 +22,50 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
     />
     <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
     <link rel="stylesheet" href="./css/components.css" />
     <script type="module" src="./js/main.js"></script>
   </head>
   <body>
     <div class="background-dots" data-background-dots aria-hidden="true"></div>
-    <main>
-      <h1>Portfolio</h1>
+
+    <header class="site-header">
+      <a class="site-header__logo" href="#top">Søreng</a>
+      <nav aria-label="Main">
+        <ul class="site-header__links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 class="text-gradient" id="hero-title">Emil Søreng</h1>
+      </section>
+
+      <hr class="separator" />
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 class="text-gradient" id="projects-title">Projects</h2>
+      </section>
+
+      <hr class="separator" />
+
+      <section id="about" aria-labelledby="about-title">
+        <h2 class="text-gradient" id="about-title">About</h2>
+      </section>
+
+      <hr class="separator" />
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 class="text-gradient" id="contact-title">Contact</h2>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Emil Søreng · Málaga</p>
+    </footer>
   </body>
 </html>
