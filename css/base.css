@@ -1,0 +1,116 @@
+/* Design tokens. The colours and sizes match the dark theme of tickettoken.no, so the
+   portfolio and the company site share one visual identity. */
+:root {
+  /* Colours */
+  --color-background: hsl(222.2 84% 4.9%);
+  --color-foreground: hsl(210 40% 98%);
+  --color-card: hsl(222.2 47.4% 11.2% / 0.5);
+  --color-primary: hsl(263.4 70% 50.4%);
+  --color-muted: hsl(215 20.2% 65.1%);
+  --color-border: hsl(217.2 32.6% 17.5%);
+  --color-dot: oklch(0.35 0.25 270 / 0.4);
+  --gradient-heading: linear-gradient(to right, #9333ea, #3b82f6);
+
+  /* Typography */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-h2: clamp(1.875rem, 1.4rem + 2vw, 3rem);
+  --font-size-h1: clamp(2.5rem, 1.5rem + 5vw, 4.5rem);
+  --line-height-tight: 1.1;
+  --line-height-body: 1.6;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 3rem;
+  --space-xl: 6rem;
+
+  /* Shape and motion */
+  --radius: 0.5rem;
+  --transition: 200ms ease;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+/* Base */
+body {
+  min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  line-height: var(--line-height-tight);
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: 700;
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: 700;
+}
+
+h3 {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+/* One visible focus style for every interactive element, for keyboard users */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: var(--color-foreground);
+}
+
+/* The purple-to-blue heading gradient from tickettoken.no. fit-content makes the gradient
+   span the text itself, not the full width of the block, so the blue end is visible. */
+.text-gradient {
+  width: fit-content;
+  background-image: var(--gradient-heading);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
