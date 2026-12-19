@@ -167,6 +167,91 @@
   }
 }
 
+/* Project cards: one column on phones, then as many 20rem columns as fit (two on tablets,
+   three on desktop) */
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: var(--space-md);
+}
+
+/* Glass card, as the feature cards on tickettoken.no */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding: var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-card);
+  box-shadow: var(--shadow-card);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  transition:
+    background-color var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition);
+}
+
+/* :focus-within gives keyboard users the same highlight when they tab to a link in the card */
+.project-card:hover,
+.project-card:focus-within {
+  border-color: var(--color-primary-soft);
+  background-color: var(--color-card-hover);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.project-card__course {
+  margin-top: var(--space-sm);
+  color: var(--color-primary-text);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.project-card__teaser {
+  flex-grow: 1;
+  color: var(--color-muted);
+}
+
+/* The links sit at the bottom so they line up across cards of different length */
+.project-card__links {
+  display: flex;
+  gap: var(--space-xs);
+  margin-top: var(--space-sm);
+  margin-left: calc(-1 * var(--space-sm));
+}
+
+/* A simple dark browser window around the thumbnail */
+.browser-frame {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-button);
+}
+
+.browser-frame__bar {
+  display: flex;
+  gap: 0.375rem;
+  padding: 0.625rem 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.browser-frame__dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: var(--color-border);
+}
+
+.browser-frame__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
 /* About */
 .about {
   display: grid;
