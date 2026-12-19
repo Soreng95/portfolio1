@@ -5,11 +5,18 @@
   --color-background: hsl(222.2 84% 4.9%);
   --color-foreground: hsl(210 40% 98%);
   --color-card: hsl(222.2 47.4% 11.2% / 0.5);
+  --color-card-hover: hsl(222.2 47.4% 11.2% / 0.75);
   --color-primary: hsl(263.4 70% 50.4%);
+  --color-primary-soft: hsl(263.4 70% 50.4% / 0.5);
   --color-muted: hsl(215 20.2% 65.1%);
+  --color-header: hsl(222.2 84% 4.9% / 0.7);
   --color-border: hsl(217.2 32.6% 17.5%);
   --color-dot: oklch(0.35 0.25 270 / 0.4);
   --gradient-heading: linear-gradient(to right, #9333ea, #3b82f6);
+  --gradient-shimmer: conic-gradient(from 90deg at 50% 50%, #e2cbff 0%, #393bb2 50%, #e2cbff 100%);
+  --color-button: #020617;
+  --color-ring: #94a3b8;
+  --color-ring-offset: #f8fafc;
 
   /* Typography */
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -28,6 +35,10 @@
   --space-md: 1.5rem;
   --space-lg: 3rem;
   --space-xl: 6rem;
+
+  /* Layout */
+  --content-width: 72rem;
+  --header-height: 4rem;
 
   /* Shape and motion */
   --radius: 0.5rem;
