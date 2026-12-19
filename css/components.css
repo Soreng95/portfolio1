@@ -54,3 +54,115 @@
     animation: none;
   }
 }
+
+/* Icons are inline SVGs that take the size and colour of the text around them */
+.icon {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
+}
+
+/* Hero content */
+.hero__content {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-md);
+}
+
+.hero__eyebrow {
+  color: var(--color-muted);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.hero__intro {
+  max-width: 42rem;
+  color: var(--color-muted);
+  font-size: var(--font-size-lg);
+}
+
+.hero__intro a {
+  color: var(--color-foreground);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-md);
+  margin-top: var(--space-sm);
+}
+
+/* Shimmer pill button, as the main call to action on tickettoken.no: a slowly spinning
+   gradient shows through a 1px gap around a dark label */
+.button-shimmer {
+  position: relative;
+  display: inline-flex;
+  width: 12rem;
+  height: 3rem;
+  padding: 1px;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: box-shadow var(--transition);
+}
+
+.button-shimmer::before {
+  content: "";
+  position: absolute;
+  inset: -1000%;
+  z-index: -1;
+  background-image: var(--gradient-shimmer);
+  animation: spin 4s linear infinite;
+}
+
+.button-shimmer__label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background-color: var(--color-button);
+  color: var(--color-foreground);
+  font-weight: 500;
+}
+
+.button-shimmer:hover {
+  box-shadow:
+    0 0 0 2px var(--color-ring-offset),
+    0 0 0 4px var(--color-ring);
+}
+
+/* Plain text link with an icon, for secondary actions */
+.button-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: 999px;
+  color: var(--color-foreground);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color var(--transition);
+}
+
+.button-ghost:hover {
+  background-color: var(--color-card);
+}
+
+@keyframes spin {
+  to {
+    rotate: 360deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button-shimmer::before {
+    animation: none;
+  }
+}

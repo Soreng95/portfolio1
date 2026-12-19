@@ -12,6 +12,10 @@
   --color-border: hsl(217.2 32.6% 17.5%);
   --color-dot: oklch(0.35 0.25 270 / 0.4);
   --gradient-heading: linear-gradient(to right, #9333ea, #3b82f6);
+  --gradient-shimmer: conic-gradient(from 90deg at 50% 50%, #e2cbff 0%, #393bb2 50%, #e2cbff 100%);
+  --color-button: #020617;
+  --color-ring: #94a3b8;
+  --color-ring-offset: #f8fafc;
 
   /* Typography */
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
