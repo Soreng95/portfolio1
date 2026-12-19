@@ -166,3 +166,83 @@
     animation: none;
   }
 }
+
+/* About */
+.about {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-md);
+  text-align: center;
+}
+
+.about__text {
+  max-width: 42rem;
+  color: var(--color-muted);
+  font-size: var(--font-size-lg);
+}
+
+.about__subtitle {
+  margin-top: var(--space-sm);
+}
+
+/* Small rounded tags, used for the tech stack */
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-xs);
+  max-width: 48rem;
+  padding: 0;
+  list-style: none;
+}
+
+.chip {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background-color: var(--color-card);
+  font-size: var(--font-size-sm);
+}
+
+/* Contact */
+.contact {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-md);
+  text-align: center;
+}
+
+.contact__text {
+  color: var(--color-muted);
+  font-size: var(--font-size-lg);
+}
+
+.contact__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: 0;
+  list-style: none;
+}
+
+/* Bordered pill button with the same hover as the cards */
+.button-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background-color: var(--color-card);
+  font-weight: 500;
+  text-decoration: none;
+  transition:
+    background-color var(--transition),
+    border-color var(--transition);
+}
+
+.button-outline:hover {
+  border-color: var(--color-primary-soft);
+  background-color: var(--color-card-hover);
+}
