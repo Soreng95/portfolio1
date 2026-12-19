@@ -6,6 +6,8 @@
   --color-foreground: hsl(210 40% 98%);
   --color-card: hsl(222.2 47.4% 11.2% / 0.5);
   --color-card-hover: hsl(222.2 47.4% 11.2% / 0.75);
+  /* A lighter purple for small text: the primary purple is too dark to read on the background */
+  --color-primary-text: hsl(258.3 89.5% 70%);
   --color-primary: hsl(263.4 70% 50.4%);
   --color-primary-soft: hsl(263.4 70% 50.4% / 0.5);
   --color-muted: hsl(215 20.2% 65.1%);
@@ -42,6 +44,8 @@
 
   /* Shape and motion */
   --radius: 0.5rem;
+  --shadow-card: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --shadow-card-hover: 0 25px 50px -12px rgb(0 0 0 / 0.25);
   --transition: 200ms ease;
 }
 

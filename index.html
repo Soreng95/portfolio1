@@ -82,6 +82,8 @@
 
       <section id="projects" aria-labelledby="projects-title">
         <h2 class="text-gradient" id="projects-title">Projects</h2>
+        <!-- Cards are rendered here by src/ui/project-card.ts from src/data/projects.ts -->
+        <div class="project-list" data-project-list></div>
       </section>
 
       <hr class="separator" />
@@ -230,6 +232,66 @@
         </div>
       </section>
     </main>
+
+    <template id="project-card-template">
+      <article class="project-card">
+        <div class="browser-frame">
+          <div class="browser-frame__bar" aria-hidden="true">
+            <span class="browser-frame__dot"></span>
+            <span class="browser-frame__dot"></span>
+            <span class="browser-frame__dot"></span>
+          </div>
+          <img
+            class="browser-frame__image"
+            data-project-image
+            src=""
+            alt=""
+            width="960"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+        <p class="project-card__course" data-project-course></p>
+        <h3 data-project-title></h3>
+        <p class="project-card__teaser" data-project-teaser></p>
+        <div class="project-card__links">
+          <a class="button-ghost" data-project-repo href="" target="_blank" rel="noopener noreferrer">
+            <!-- Icon: Lucide "code", https://lucide.dev/icons/code (ISC licence) -->
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+            Code
+          </a>
+          <a class="button-ghost" data-project-live href="" target="_blank" rel="noopener noreferrer">
+            Live
+            <!-- Icon: Lucide "arrow-up-right", https://lucide.dev/icons/arrow-up-right (ISC licence) -->
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg>
+          </a>
+        </div>
+      </article>
+    </template>
 
     <footer class="site-footer">
       <p>© 2026 Emil Søreng · Málaga</p>
