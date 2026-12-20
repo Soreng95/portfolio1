@@ -167,11 +167,11 @@
   }
 }
 
-/* Project cards: one column on phones, then as many 20rem columns as fit (two on tablets,
-   three on desktop) */
+/* Project cards: one column on phones, then as many 18rem columns as fit (two on tablets,
+   three from about 960px) */
 .project-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
   gap: var(--space-md);
 }
 
