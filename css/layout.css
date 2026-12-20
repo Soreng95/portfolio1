@@ -12,6 +12,26 @@ html {
   }
 }
 
+/* Hidden above the page until it receives keyboard focus, so keyboard users can jump past
+   the header straight to the content */
+.skip-link {
+  position: absolute;
+  top: var(--space-xs);
+  left: var(--space-xs);
+  z-index: 20;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius);
+  background-color: var(--color-button);
+  color: var(--color-foreground);
+  font-weight: 500;
+  translate: 0 -200%;
+  transition: translate var(--transition);
+}
+
+.skip-link:focus {
+  translate: 0 0;
+}
+
 /* Header */
 .site-header {
   position: sticky;
@@ -57,7 +77,9 @@ html {
 
 /* Sections */
 main > section {
-  width: min(100% - 2 * var(--space-md), var(--content-width));
+  /* width + max-width instead of min(): same result, and the W3C validator accepts it */
+  width: calc(100% - 2 * var(--space-md));
+  max-width: var(--content-width);
   margin-inline: auto;
   padding-block: var(--space-xl);
 }
